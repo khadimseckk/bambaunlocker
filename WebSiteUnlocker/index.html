@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BambaUnlocker - Déblocage Mobile Pro</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <meta name="theme-color" content="#009688" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="header-inner center-content">
+      <div class="brand animated-logo">
+        <h1>BambaUnlocker <span class="emoji" aria-hidden="true">🔓</span></h1>
+        <p class="tagline">Déblocage mobile 100% digital — rapide & sécurisé</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="commande" class="card" aria-labelledby="cmdTitle">
+      <form id="formCommande" class="form" action="https://formspree.io/f/xyzpnlng" method="POST" novalidate>
+        <h2 id="cmdTitle">Passer votre commande</h2>
+
+        <div class="field">
+          <label for="firstName">Prénom</label>
+          <input id="firstName" name="Prénom" type="text" placeholder="Ton prénom" autocomplete="given-name" maxlength="50" required />
+        </div>
+
+        <div class="field">
+          <label for="lastName">Nom</label>
+          <input id="lastName" name="Nom" type="text" placeholder="Ton nom" autocomplete="family-name" maxlength="50" required />
+        </div>
+
+        <div class="field">
+          <label for="email">Email <span class="muted">(confirmation)</span></label>
+          <input id="email" name="Email" type="email" required placeholder="exemple@domaine.com" autocomplete="email" />
+        </div>
+
+        <div class="field">
+          <label for="phone">Téléphone</label>
+          <input id="phone" name="Téléphone" type="tel" required placeholder="77xxxxxxx" pattern="^7[0-9]{8}$" maxlength="9" autocomplete="tel" />
+          <small class="hint">Format: commence par 7 et 9 chiffres au total</small>
+        </div>
+
+        <div class="field">
+          <label for="selectBrand">Marque</label>
+          <select id="selectBrand" name="Marque" required>
+            <option value="">-- Choisir une marque --</option>
+            <option value="apple">Apple</option>
+            <option value="samsung">Samsung</option>
+            <option value="tecno">Tecno</option>
+            <option value="xiaomi">Xiaomi</option>
+            <option value="huawei">Huawei</option>
+            <option value="oppo">Oppo</option>
+            <option value="realme">Realme</option>
+            <option value="infinix">Infinix</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="selectModel">Modèle</label>
+          <select id="selectModel" name="Modèle" disabled required>
+            <option value="">-- Choisir un modèle --</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="selectService">Service</label>
+          <select id="selectService" name="Service" disabled required>
+            <option value="">-- Choisir un service --</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="imeiInput">IMEI <small class="muted">(15 chiffres — requis pour Apple & certains Samsung)</small></label>
+          <input id="imeiInput" name="IMEI" type="text" inputmode="numeric" maxlength="15" placeholder="Entrez l'IMEI (15 chiffres)" pattern="\\d{15}" autocomplete="off" />
+        </div>
+
+        <p id="prixService" class="price" aria-live="polite" aria-atomic="true">Prix estimé : —</p>
+
+        <!-- Hidden inputs for Formspree -->
+        <input type="hidden" name="_subject" value="Nouvelle commande BambaUnlocker" />
+        <input type="hidden" name="_language" value="fr" />
+        <input type="hidden" id="emailReply" name="_replyto" />
+
+        <div class="form-actions">
+          <button type="submit" id="submitBtn" class="btn primary">Envoyer la commande</button>
+          <button type="button" id="clearBtn" class="btn ghost">Réinitialiser</button>
+          <button type="button" id="whatsappBtn" class="btn" style="background:#25D366; color:#fff;">
+            Envoyer via WhatsApp
+          </button>
+        </div>
+
+        <div id="loading" class="loading" aria-hidden="true" hidden>
+          <span class="loader"></span> Envoi en cours...
+        </div>
+      </form>
+
+      <div id="confirmation" class="confirmation" role="status" aria-live="assertive" hidden></div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="contact">
+        <h3>Contactez BambaUnlocker</h3>
+        <p>Email : <a href="mailto:bambatech.sn@gmail.com">bambatech.sn@gmail.com</a></p>
+        <p>Téléphone : <a href="tel:+221773154877">+221 77 315 4877</a></p>
+        <p>WhatsApp : <a href="https://wa.me/221773154877" target="_blank" rel="noopener noreferrer">+221 77 315 4877</a></p>
+      </div>
+
+      <div class="hours">
+        <h3>Horaires</h3>
+        <p>Lun - Ven : 09h - 23h</p>
+        <p>Sam : 10h - 23h</p>
+        <p>Dim : 10h - 20h</p>
+      </div>
+
+      <div class="social">
+        <h3>Suivez-nous</h3>
+        <div class="social-links">
+          <a href="https://chat.whatsapp.com/DeU97yT1NBlAhFoXp7PtlE?mode=ac_t" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="https://www.tiktok.com/@astuceenwolof?_t=ZM-8ynaZcojsds&_r=1" target="_blank" rel="noopener noreferrer">TikTok</a>
+          <a href="https://youtube.com/@khadimitech?si=7zMKvE_8EQ1xSZkW" target="_blank" rel="noopener noreferrer">Youtube</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> BambaUnlocker. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
